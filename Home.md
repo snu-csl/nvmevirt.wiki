@@ -2,7 +2,7 @@
 # NVMeVirt: A Versatile Software-defined Virtual NVMe Device
 
 
-### __Disclaimer__: _We are currently in the process of preparing documentation for our NVMeVirt software. Please stay tuned for updates and further information on how to use NVMeVirt effectively. Thanks for your patience._
+__Disclaimer__: _We are currently in the process of preparing documentation for our NVMeVirt software. Please stay tuned for updates and further information on how to use NVMeVirt effectively. Thanks for your patience._
 
 
 # Table of Contents
