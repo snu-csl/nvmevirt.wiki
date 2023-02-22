@@ -1,1 +1,1 @@
-(c) 2023 [Systems Software and Architecture Laboratory](http://csl.snu.ac.kr), Seoul National University.
+&copy; 2023 [Systems Software and Architecture Laboratory](http://csl.snu.ac.kr), Seoul National University.
